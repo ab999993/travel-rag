@@ -1,0 +1,18 @@
+# Web 框架
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6
+python-dotenv>=1.0
+
+# LangChain 生态
+langchain-core>=0.3,<2.0
+langchain-openai>=0.2,<2.0
+langchain-chroma>=0.2,<2.0
+langchain-text-splitters>=0.3,<2.0
+
+# 向量数据库
+chromadb>=0.5.20,<2.0
+
+# 本地 Embedding（sentence-transformers 自带 CPU 版 PyTorch）
+sentence-transformers>=3.0,<6.0
